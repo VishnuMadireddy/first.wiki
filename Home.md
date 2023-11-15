@@ -1,2 +1,2 @@
 Welcome to the first wiki!
-[nos autoload]
+[nos autoload](./VVR)
